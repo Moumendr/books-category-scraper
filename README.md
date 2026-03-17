@@ -26,4 +26,6 @@ python main.py
 
 ## Example Output
 
-![Scraper Result](output_example.png)
+<p align="center">
+ <img src="output_example.png" width="800"/>
+</p>
